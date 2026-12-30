@@ -1,0 +1,29 @@
+{
+  "name": "bw-bridge",
+  "private": true,
+  "version": "0.2.8",
+  "type": "module",
+  "description": "Local bridge between the Tampermonkey userscript and the Bitwarden CLI (silent lookup + silent save).",
+  "license": "MIT",
+  "author": "kcck-tools",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kcck-tools/bw-bridge.git"
+  },
+  "homepage": "https://github.com/kcck-tools/bw-bridge#readme",
+  "bugs": {
+    "url": "https://github.com/kcck-tools/bw-bridge/issues"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "start": "node bridge.mjs",
+    "secret": "node set-secret.mjs",
+    "status": "node status.mjs",
+    "build": "node build-userscript.mjs",
+    "serve": "node serve-userscript.mjs",
+    "test": "node --test test/",
+    "gate": "node --check bridge.mjs && node --check bw-cli.mjs && node --check pending.mjs && node --check items-cache.mjs && node --check serve-userscript.mjs && node --check userscript/core.js && node --check userscript/bw-bridge.user.js && node --test test/core.test.mjs test/pending.test.mjs test/items-cache.test.mjs test/bw-cli.test.mjs test/extension-manifest.test.mjs"
+  }
+}

@@ -1,0 +1,13 @@
+node_modules/
+dist/
+backups/
+.tmp/
+tmp/
+*.log
+token.txt
+secret.dpapi
+bad-items.json
+com.local.bw_bridge.json
+launch-host.cmd
+start-bridge-edge.cmd
+start-bridge.vbs

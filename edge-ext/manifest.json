@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Bitwarden Local Bridge Launcher",
+  "version": "1.0.2",
+  "description": "Starts the local bw-bridge helper with Edge and lets it stop when Edge closes.",
+  "background": { "service_worker": "sw.js" },
+  "permissions": ["nativeMessaging", "alarms"],
+  "host_permissions": ["http://127.0.0.1:8793/*"],
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAkuRmkqkhh3PWV3lc8h1KWKVjwP4vZOMZ3UJlJRJNlunuyRnTDRadJMifCQhlA9A6Drv2wHoBC4Jnukr/D0QyL8nevEEZ1Um7sBjMfUlAgzm3KApzrt8FcXnslY1OpSg3ncPzwFK0OZWDFztLtZx4laJN1toJM+zCQ87ThrQwX0nSBKOXgb5q7Ns/WhR6PqU156Vmc0f9zS+mv+QKB9bWXopeVXiXnlzIcE5UQiYvfP20/acWVPuEOpRFbw4zpM2HTiEYnKvXUOtmBiAPVgFbrezioDjtAiVUjRbS478sSLui0hcWD23ZydjUmfb5bTSYT7ty1oFKtJoghKBZSW5llQIDAQAB"
+}
